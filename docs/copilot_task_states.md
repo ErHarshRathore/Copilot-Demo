@@ -1,0 +1,5 @@
+- `GROOMING` - Task is being reviewed and refined.
+- `TODO` - Task is created but not yet started.
+- `IN_PROGRESS` - Task is currently being worked on.
+- `DONE` - Task is completed successfully.
+- `FAILED` - Task could not be completed, with reasons documented.
